@@ -5,234 +5,82 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Visual Portfolio – Matilde Piccoli</title>
 
-  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <!-- Locomotive Scroll -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
-
-  <!-- Fonts & Icons -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,600,700" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.4.0/css/font-awesome.min.css" />
-
-  <!-- Custom -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-barba="wrapper">
+<body>
+  <!-- ===== HEADER: kept consistent with the existing website ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Matilde Piccoli</a>
 
-    <!-- ===== HEADER ===== -->
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
-            <div class="container-fluid">
-                <!-- Brand Name -->
-                <a class="navbar-brand" href="#">Matilde Piccoli</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideMenu" aria-controls="sideMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-                <!-- Hamburger Button for Small Screens -->
-                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideMenu" aria-controls="sideMenu">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <!-- Navigation Links for Large Screens -->
-                <div class="collapse navbar-collapse">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="CV.html">Bio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="visual_portfolio.html">Visual Portfolio</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-
-        <!-- Sidebar Menu for Small Screens -->
-        <div class="offcanvas offcanvas-start bg-black" id="sideMenu" tabindex="-1" aria-labelledby="sideMenuLabel">
-            <div class="offcanvas-header">
-                <h5 class="offcanvas-title text-white" id="sideMenuLabel">Menu</h5>
-                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            </div>
-            <div class="offcanvas-body">
-                <ul class="nav flex-column">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="CV.html">Bio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="visual_portfolio.html">Visual Portfolio</a>
-                    </li>
-                </ul>
-            </div>
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="CV.html">Bio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="visual_portfolio.html">Visual Portfolio</a></li>
+          </ul>
         </div>
-    </header>
-        <div data-scroll-container>
-            <div data-barba="container" data-barba-namespace="portfolio">
-        <!-- ===== PORTFOLIO ===== -->
-        <section class="portfolio-section py-5 bg-light" data-scroll-section>
-            <div class="container text-center">
-            <section class="site-section">
-                <div class="container">
-                    <h1 class="text-center">Portfolio of Projects</h1>
-                </div>
-            </section>
+      </div>
+    </nav>
 
-            <!-- Category Buttons -->
-            <div class="btn-group mb-5" role="group">
-                <button type="button" class="btn btn-outline-success active" data-filter="all">All</button>
-                <button type="button" class="btn btn-outline-success" data-filter="data">Data Investigation</button>
-                <button type="button" class="btn btn-outline-success" data-filter="illustration">Illustration</button>
-                <button type="button" class="btn btn-outline-success" data-filter="animation">Animation</button>
-                <button type="button" class="btn btn-outline-success" data-filter="performance">Performance</button>
-            </div>
-            <!-- ===== GRID ===== -->
-            <div class="row portfolio-grid gx-1 gy-4">
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <img src="assets/img/WhatAreYourDigitalRights.png" class="img-fluid rounded" alt="Digital Rights" />
-                    <div class="overlay"> <span><small><b>Your Digital Rights</b><br> Collab: Personal Data.io</small></span></div>
-                    <!-- <div class="portfolio-hover" data-bs-toggle="modal" data-bs-target="#modalDigitalRights"></div> -->
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <video class="img-fluid rounded" autoplay loop muted playsinline preload="auto">
-                    <source src="assets/vid/Coltan_v1 2.mp4" type="video/mp4" />
-                    </video>
-                    <div class="overlay"> <span><small><b>Story of A Everyday Object</b><br> In Progress</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/Utopia 2.png" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Utopia</b><br> Collab: Teatro Maurensig</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/GlobalCons3.jpg" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Global Consumocracy</b><br></small></span></div>
-                </div>
-                <div class="ccol-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/bird.png" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Passion Festival</b><br> Collab: Musée Daphinois, UGA</small></span></div>
-                </div> 
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/MuseeGrenoble_insta1080x1350.png" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Passion Festival</b><br>Collab: Musée de Grenoble, UGA</small></span></div>
-                </div>               
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/caposella_all_page_007.jpg (merged).png" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>Al camposanto</b><br></small></span></div>
-                </div>
-            
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="animation">
-                    <video class="img-fluid rounded" autoplay loop muted playsinline preload="auto">
-                    <source src="assets/vid/Palta.mp4" type="video/mp4" />
-                    </video>
-                    <div class="overlay"> <span><small><b>No Es Sequilla</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="animation">
-                    <img src="assets/vid/ceasefire.gif" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>Ceasefire</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="animation">
-                    <img src="assets/vid/Apple.gif" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>Nocciolo</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/Bon26_LD 1.png" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Utopia</b><br> Collab: Teatro Maurensig</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="animation">
-                    <img src="assets/img/seeds_frame.jpg" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>A Seed's Memory</b><br>Collab: Sementi Indipendenti</small></span></div>
-                </div>
-
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/aliceinWonderland.png" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>Alice in Wonderland</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/WhenNightComes1.png" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>When Night comes</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/id_myhips_thekey.jpeg" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Id: my Hips & the Key</b><br></small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/corazones.png" class="img-fluid rounded" alt="Editorial Illustration" />
-                    <div class="overlay"> <span><small><b>Corazones</b><br> </small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="performance">
-                    <video class="img-fluid rounded" autoplay loop muted playsinline preload="auto">
-                        <source src="assets/vid/MujeresCutx2.mp4" type="video/mp4" />
-                        </video>
-                        <div class="overlay"> <span><small><b>Mujeres Rocas</b><br>Collab: Alicia Lazaro</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/sd3.png" class="img-fluid rounded" alt="Affiches" />
-                    <div class="overlay"> <span><small><b>Small Details</b><br> Collab: Degio</small></span></div>
-                </div>
-                <!-- <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <img src="assets/img/" class="img-fluid rounded" alt="digital rights" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <img src="assets/img/" class="img-fluid rounded" alt="story everyday" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <img src="assets/img/" class="img-fluid rounded" alt="ai" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="data">
-                    <img src="assets/img/" class="img-fluid rounded" alt="uomospecchio" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/" class="img-fluid rounded" alt="more affiches" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 col-lg-3 portfolio-thumb" data-category="illustration">
-                    <img src="assets/img/" class="img-fluid rounded" alt="albo caposela" />
-                    <div class="overlay"><span><br><small>TODO</small></span></div>
-                </div> -->
-            </div>
-            </div>
-            <h5 class="text-center">More projects and details to be added soon...</h5>
-        </section>
-
-        <!-- === Modal for Digital Rights === -->
-        <div class="modal fade" id="modalDigitalRights" tabindex="-1" aria-hidden="true">
-            <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content">
-                <button type="button" class="btn-close ms-auto m-3" data-bs-dismiss="modal" aria-label="Close"></button>
-                <div class="modal-body text-center">
-                <img src="assets/img/brain.jpg" class="img-fluid mb-3 rounded" alt="Digital Rights" />
-                <h3 class="mt-2">Digital Rights — Personal Data.io</h3>
-                <p class="text-muted">
-                    Investigation into how data ownership affects transparency and algorithmic governance.
-                    Includes visualization and storytelling techniques for ethical tech narratives.
-                </p>
-                </div>
-            </div>
-        
-            </div>
-        </div>
-        <!-- ===== FOOTER ===== -->
-        <footer class="site-footer" data-scroll-section>
-            <div class="footer-container">
-            <a href="https://www.linkedin.com/in/matilde-piccoli" target="_blank" class="contact-item"><i class="fa fa-linkedin"></i> matilde.piccoli</a>
-            <a href="mailto:matilde.piccoli@gmail.com" class="contact-item"><i class="fa fa-envelope"></i> matilde.piccoli@gmail.com</a>
-            <a href="https://www.instagram.com/matilde.piccoli" target="_blank" class="contact-item"><i class="fa fa-instagram"></i> @mainas.art</a>
-            </div>
-        </footer>
-
-        <!-- ===== SCRIPTS ===== -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
-        <script src="scripts.js"></script>
-        </div>
+    <div class="offcanvas offcanvas-start bg-black" id="sideMenu" tabindex="-1" aria-labelledby="sideMenuLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title text-white" id="sideMenuLabel">Menu</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="CV.html">Bio</a></li>
+          <li class="nav-item"><a class="nav-link" href="visual_portfolio.html">Visual Portfolio</a></li>
+        </ul>
+      </div>
     </div>
+  </header>
+
+  <main class="portfolio-page">
+    <section class="portfolio-section portfolio-section-clean py-5">
+      <div class="container-fluid px-3 px-md-4">
+        <div class="portfolio-heading">
+          <h1>Portfolio of Projects</h1>
+          <p>Visual research, illustration, animation and performance.</p>
+        </div>
+
+        <div class="portfolio-filter-bar" role="group" aria-label="Portfolio filters">
+          <button type="button" class="portfolio-filter active" data-filter="all">All</button>
+          <button type="button" class="portfolio-filter" data-filter="data">Data Investigation</button>
+          <button type="button" class="portfolio-filter" data-filter="illustration">Illustration</button>
+          <button type="button" class="portfolio-filter" data-filter="animation">Animation</button>
+          <button type="button" class="portfolio-filter" data-filter="performance">Performance</button>
+        </div>
+
+        <!-- Cards are rendered from projects-data.js so the grid and project pages stay in sync. -->
+        <div id="portfolioGrid" class="portfolio-grid-modern" aria-live="polite"></div>
+
+        <h5 class="portfolio-more-note">More projects and details to be added soon...</h5>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <a href="https://www.linkedin.com/in/matilde-piccoli" target="_blank" class="contact-item"><i class="fa fa-linkedin"></i> matilde.piccoli</a>
+      <a href="mailto:matilde.piccoli@gmail.com" class="contact-item"><i class="fa fa-envelope"></i> matilde.piccoli@gmail.com</a>
+      <a href="https://www.instagram.com/matilde.piccoli" target="_blank" class="contact-item"><i class="fa fa-instagram"></i> @mainas.art</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="projects-data.js"></script>
+  <script src="scripts.js"></script>
 </body>
 </html>
