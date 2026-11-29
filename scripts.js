@@ -18,7 +18,8 @@
   function renderMedia(project, context) {
     const alt = escapeHTML(project.alt || project.title);
     if (project.mediaType === "red-placeholder") {
-      return `<div class="portfolio-card-placeholder portfolio-card-placeholder--red" role="img" aria-label="Solid red placeholder"></div>`;
+      const source = project.thumb || project.src || "assets/portfolio/home-tree.webp";
+      return `<img class="portfolio-card-media" src="${escapeHTML(source)}" alt="${source === "assets/portfolio/home-tree.webp" ? "Tree illustration background" : alt}" loading="lazy" decoding="async" />`;
     }
     if (project.mediaType === "placeholder") {
       return `<div class="${context === "thumb" ? "portfolio-card-placeholder" : "project-empty-placeholder"}" role="img" aria-label="${alt}">${escapeHTML(project.title)}<span>Images coming soon</span></div>`;
@@ -59,25 +60,20 @@
     const grid = document.getElementById("portfolioGrid");
     if (!grid) return;
 
-    const sortedProjects = projects
-      .map((project, index) => ({ project, index }))
-      .sort((a, b) => {
-        const aIsRed = a.project.mediaType === "red-placeholder";
-        const bIsRed = b.project.mediaType === "red-placeholder";
-        if (aIsRed !== bIsRed) return aIsRed ? 1 : -1;
-
-        const year = (project) => {
-          const years = String(project.date || "").match(/\b(?:19|20)\d{2}\b/g);
-          return years ? Math.max(...years.map(Number)) : -Infinity;
-        };
-        return year(b.project) - year(a.project) || a.index - b.index;
-      })
-      .map(({ project }) => project);
-
-    grid.innerHTML = sortedProjects
+    grid.innerHTML = projects
       .map(
-        (project) => `
-        <a class="portfolio-card${project.mediaType === "red-placeholder" ? " portfolio-card--red" : ""}" href="${projectUrl(project)}" data-category="${escapeHTML(Array.isArray(project.category) ? project.category.join(" ") : project.category)}">
+        (project) => project.mediaType === "red-placeholder" ? `
+        <div class="portfolio-card portfolio-card--progress" data-category="${escapeHTML(Array.isArray(project.category) ? project.category.join(" ") : project.category)}">
+          <div class="portfolio-card-frame">
+            ${renderMedia(project, "thumb")}
+            <div class="portfolio-card-overlay">
+              <span class="portfolio-card-title">${escapeHTML(project.title)}</span>
+              <span class="portfolio-card-meta">Project in progress - detail not available yet</span>
+            </div>
+          </div>
+        </div>
+      ` : `
+        <a class="portfolio-card" href="${projectUrl(project)}" data-category="${escapeHTML(Array.isArray(project.category) ? project.category.join(" ") : project.category)}">
           <div class="portfolio-card-frame">
             ${renderMedia(project, "thumb")}
             <div class="portfolio-card-overlay">

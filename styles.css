@@ -863,22 +863,6 @@ letter-spacing: 1px;
   font-weight: 400;
 }
 
-.portfolio-card-placeholder--red {
-  background: #c30016;
-}
-
-.portfolio-card--red .portfolio-card-overlay {
-  justify-content: center;
-  align-items: center;
-  background: none;
-  opacity: 1;
-  text-align: center;
-}
-
-.portfolio-card--red .portfolio-card-title {
-  font-size: clamp(1rem, 1.5vw, 1.4rem);
-}
-
 .portfolio-card:hover .portfolio-card-media {
   transform: scale(1.045);
   filter: saturate(1.02) contrast(1.05);

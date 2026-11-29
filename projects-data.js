@@ -27,9 +27,62 @@ const PROJECTS = [
     short: "Ongoing investigation",
     description: "An ongoing investigation tracing lithium's transformations through the journey of a smartphone battery. The proposed interactive documentary uses the material's perspective to connect its changing forms with the people and places it encounters, through animation, testimony and data visualisation. In collaboration with Elena Gazzarrini. The project link is not available yet.",
     projectLink: "",
-    gallery: []
+    gallery: [
+      { mediaType: "image", src: "assets/portfolio/lithium-metamorphosis-production.webp", alt: "Lithium production and compounds data visualisation" }
+    ]
   },
-
+  {
+    id: "passion-festival-grenoble",
+    title: "Passion Festival",
+    date: "2024",
+    type: "Illustration / visual identity",
+    category: "illustration",
+    collaboration: "Musée de Grenoble, UGA",
+    mediaType: "image",
+    thumb: "assets/img/MuseeGrenoble_insta1080x1350.png",
+    src: "assets/img/MuseeGrenoble_insta1080x1350.png",
+    alt: "Passion Festival Grenoble illustration",
+    short: "Collab: Musée de Grenoble, UGA",
+    description: "Illustration and visual communication for a night of performing arts in collaboration between Musée de Grenoble and Université Grenoble Alpes in Grenoble, France.",
+    gallery: [
+      { mediaType: "image", src: "assets/portfolio/musee-grenoble-festival.webp", alt: "Musée de Grenoble festival artwork and flyer" },
+      { mediaType: "image", src: "assets/portfolio/musee-grenoble-process.webp", alt: "Musée de Grenoble posters, signage and pin formats" }
+    ]
+  },
+  {
+    id: "a-seeds-memory",
+    title: "A Seed's Memory",
+    date: "",
+    type: "Animation / visual storytelling",
+    category: "animation",
+    collaboration: "Sementi Indipendenti",
+    mediaType: "image",
+    thumb: "assets/img/seeds_frame.jpg",
+    src: "assets/img/seeds_frame.jpg",
+    alt: "A Seed's Memory",
+    short: "Collab: Sementi Indipendenti",
+    description: "Memento – A Seed's Memory is a looped animation made from nearly 600 hand-painted frames in acrylic, oil pastel and pen.",
+    poem: "For our forefathers, seeds were life’s currency and a dowry of survival\nA knowledge of care and cycles passed down by laborious hands\nselecting, conserving, digging\nThe memory of a seed intertwining the routes of our nomadic behaviours\nThrough our choices, creating new varieties of life\n\nBut then, we sat down, and our hands grew stiffer\nThe ancestral inheritance was erased in a few Earth’s revolutions\nBy the promise of centralisation, productivity, convenience\nDiversity was light-heartedly destroyed with a few pliers\n\nSo many seeds are needed just for one of us to live,\nYet so few of us are still in charge of the knowledge\nOf how to preserve their historical memory, and preserve ourselves\n\nBy forgetting our value in this cycle, we grew blind to the potential\nWe wander in search of a role beyond that of sterile consumers\nBut we look for a solution in the here and now\n\nA seed is not a product but inherently an idea, a process\nEnclosing all the empowerment that comes from a dynamic identity\nA memento of what we are, bearers and spreaders of life beyond ourselves\n\nYet, in our veins, too, there is an inheritance that cannot be lost\nOur arms already know the choreography of selection and creation,\nA knowledge rooted in us, just like the seeds in the soil\n\nWe don't need to endure overwhelming times,\nIn our hands is contained so much hope for the future,\nA dormant yet quivering instinct to regenerate,\nToday’s seeds as tomorrow’s raft, our hands the oars\n\nThe Millet, the Cauliflower, the Corn\nEach seed a hidden gem of potential, a den of resistance\nThe possibility to rejoin the truthfully creative path of evolution\nIs on the tips of our fingers, indifferent to our individual identity,\nAsking nothing in return but to be planted",
+    carousel: [
+      { mediaType: "image", src: "assets/portfolio/seed-memory-01.jpg", alt: "A Seed's Memory image 1" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-02.jpg", alt: "A Seed's Memory image 2" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-03.jpg", alt: "A Seed's Memory image 3" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-04.jpg", alt: "A Seed's Memory image 4" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-05.jpg", alt: "A Seed's Memory image 5" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-06.jpg", alt: "A Seed's Memory image 6" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-07.jpg", alt: "A Seed's Memory image 7" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-08.jpg", alt: "A Seed's Memory image 8" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-09.jpg", alt: "A Seed's Memory image 9" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-10.jpg", alt: "A Seed's Memory image 10" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-11.jpg", alt: "A Seed's Memory image 11" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-12.jpg", alt: "A Seed's Memory image 12" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-13.jpg", alt: "A Seed's Memory image 13" },
+      { mediaType: "image", src: "assets/portfolio/seed-memory-14.jpg", alt: "A Seed's Memory image 14" }
+    ],
+    gallery: [
+      { mediaType: "video", src: "assets/portfolio/a-seeds-memory.mov", poster: "assets/portfolio/seed-memory-01.jpg", controls: true, alt: "Memento – A Seed's Memory animation" }
+    ]
+  },
   {
     id: "digital-rights",
     title: "Personal Data",
@@ -85,22 +138,31 @@ const PROJECTS = [
   //   gallery: []
   // },
   {
-    id: "global-consumocracy",
-    title: "Global Consumocracy",
-    date: "2024 · Unpublished",
+    id: "theatre-posters",
+    title: "Theatre Posters",
+    date: "2026 · Unpublished",
     type: "Illustration",
     category: "illustration",
     collaboration: "Not specified",
     mediaType: "image",
-    thumb: "assets/img/GlobalCons3.jpg",
-    src: "assets/img/GlobalCons3.jpg",
-    alt: "Global Consumocracy",
-    short: "",
-    description: "Illustration for an article on the power of consumer choice.",
+    thumb: "assets/portfolio/macbeth-thumbnail.webp",
+    src: "assets/portfolio/macbeth-thumbnail.webp",
+    alt: "Macbeth theatre poster illustration",
+    short: "Macbeth · Don Giovanni · Medea",
+    description: "Illustrations and poster proposals for theatre and opera pieces.",
+    // details: [
+    //   { title: "Macbeth", text: "Illustration for Shakespeare's Macbeth, with sketches, colour study, final drawing and suggested graphics. Ink, watercolour, pencils and oil pastels. 2026, unpublished." },
+    //   { title: "Don Giovanni", text: "Illustration for Mozart's opera Don Giovanni, with colour studies and suggested graphics. Ink, watercolour, pencils and oil pastels. 2026, unpublished." },
+    //   { title: "Medea", text: "Illustration for Euripides' Medea, with initial proposals and colour studies. Ink, watercolour, pencils and oil pastels. 2026, unpublished." }
+    // ],
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/global-consumocracy-article.webp", alt: "Global Consumocracy article illustration and related studies" }
+      { mediaType: "image", src: "assets/portfolio/macbeth-illustration.webp", alt: "Macbeth illustration" },
+      { mediaType: "image", src: "assets/portfolio/macbeth-process.webp", alt: "Macbeth sketches, colour study and graphics" },
+      { mediaType: "image", src: "assets/portfolio/don-giovanni.webp", alt: "Don Giovanni illustration and colour studies" },
+      { mediaType: "image", src: "assets/portfolio/medea.webp", alt: "Medea illustration and proposals" }
     ]
   },
+
   {
     id: "passion-festival-dauphinois",
     title: "Passion Festival",
@@ -120,22 +182,20 @@ const PROJECTS = [
     ]
   },
   {
-    id: "passion-festival-grenoble",
-    title: "Passion Festival",
-    date: "2024",
-    type: "Illustration / visual identity",
-    category: "illustration",
-    collaboration: "Musée de Grenoble, UGA",
+    id: "ceasefire",
+    title: "Ceasefire",
+    date: "",
+    type: "Animation / GIF",
+    category: "animation",
+    collaboration: "",
     mediaType: "image",
-    thumb: "assets/img/MuseeGrenoble_insta1080x1350.png",
-    src: "assets/img/MuseeGrenoble_insta1080x1350.png",
-    alt: "Passion Festival Grenoble illustration",
-    short: "Collab: Musée de Grenoble, UGA",
-    description: "Illustration and visual communication for a night of performing arts in collaboration between Musée de Grenoble and Université Grenoble Alpes in Grenoble, France.",
-    gallery: [
-      { mediaType: "image", src: "assets/portfolio/musee-grenoble-festival.webp", alt: "Musée de Grenoble festival artwork and flyer" },
-      { mediaType: "image", src: "assets/portfolio/musee-grenoble-process.webp", alt: "Musée de Grenoble posters, signage and pin formats" }
-    ]
+    displayMode: "animation-only",
+    thumb: "assets/vid/ceasefire.gif",
+    src: "assets/vid/ceasefire.gif",
+    alt: "Ceasefire GIF",
+    short: "",
+    description: "Animation for a campaign on the ceasefire in Gaza, 2024. Hand-drawn with coloured pens.",
+    gallery: []
   },
   {
     id: "al-camposanto",
@@ -174,22 +234,7 @@ const PROJECTS = [
     description: "Animation for a campaign on water shortages caused by avocado farming in rural Chile, 2024. Digitally hand-drawn.",
     gallery: []
   },
-  {
-    id: "ceasefire",
-    title: "Ceasefire",
-    date: "",
-    type: "Animation / GIF",
-    category: "animation",
-    collaboration: "",
-    mediaType: "image",
-    displayMode: "animation-only",
-    thumb: "assets/vid/ceasefire.gif",
-    src: "assets/vid/ceasefire.gif",
-    alt: "Ceasefire GIF",
-    short: "",
-    description: "Animation for a campaign on the ceasefire in Gaza, 2024. Hand-drawn with coloured pens.",
-    gallery: []
-  },
+
   {
     id: "nocciolo",
     title: "Nocciolo",
@@ -223,40 +268,7 @@ const PROJECTS = [
   //     { mediaType: "image", src: "assets/portfolio/utopia-poster.webp", alt: "Utopia poster, sketches and variations" }
   //   ]
   // },
-  {
-    id: "a-seeds-memory",
-    title: "A Seed's Memory",
-    date: "",
-    type: "Animation / visual storytelling",
-    category: "animation",
-    collaboration: "Sementi Indipendenti",
-    mediaType: "image",
-    thumb: "assets/img/seeds_frame.jpg",
-    src: "assets/img/seeds_frame.jpg",
-    alt: "A Seed's Memory",
-    short: "Collab: Sementi Indipendenti",
-    description: "Memento – A Seed's Memory is a looped animation made from nearly 600 hand-painted frames in acrylic, oil pastel and pen.",
-    poem: "For our forefathers, seeds were life’s currency and a dowry of survival\nA knowledge of care and cycles passed down by laborious hands\nselecting, conserving, digging\nThe memory of a seed intertwining the routes of our nomadic behaviours\nThrough our choices, creating new varieties of life\n\nBut then, we sat down, and our hands grew stiffer\nThe ancestral inheritance was erased in a few Earth’s revolutions\nBy the promise of centralisation, productivity, convenience\nDiversity was light-heartedly destroyed with a few pliers\n\nSo many seeds are needed just for one of us to live,\nYet so few of us are still in charge of the knowledge\nOf how to preserve their historical memory, and preserve ourselves\n\nBy forgetting our value in this cycle, we grew blind to the potential\nWe wander in search of a role beyond that of sterile consumers\nBut we look for a solution in the here and now\n\nA seed is not a product but inherently an idea, a process\nEnclosing all the empowerment that comes from a dynamic identity\nA memento of what we are, bearers and spreaders of life beyond ourselves\n\nYet, in our veins, too, there is an inheritance that cannot be lost\nOur arms already know the choreography of selection and creation,\nA knowledge rooted in us, just like the seeds in the soil\n\nWe don't need to endure overwhelming times,\nIn our hands is contained so much hope for the future,\nA dormant yet quivering instinct to regenerate,\nToday’s seeds as tomorrow’s raft, our hands the oars\n\nThe Millet, the Cauliflower, the Corn\nEach seed a hidden gem of potential, a den of resistance\nThe possibility to rejoin the truthfully creative path of evolution\nIs on the tips of our fingers, indifferent to our individual identity,\nAsking nothing in return but to be planted",
-    carousel: [
-      { mediaType: "image", src: "assets/portfolio/seed-memory-01.jpg", alt: "A Seed's Memory image 1" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-02.jpg", alt: "A Seed's Memory image 2" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-03.jpg", alt: "A Seed's Memory image 3" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-04.jpg", alt: "A Seed's Memory image 4" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-05.jpg", alt: "A Seed's Memory image 5" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-06.jpg", alt: "A Seed's Memory image 6" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-07.jpg", alt: "A Seed's Memory image 7" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-08.jpg", alt: "A Seed's Memory image 8" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-09.jpg", alt: "A Seed's Memory image 9" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-10.jpg", alt: "A Seed's Memory image 10" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-11.jpg", alt: "A Seed's Memory image 11" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-12.jpg", alt: "A Seed's Memory image 12" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-13.jpg", alt: "A Seed's Memory image 13" },
-      { mediaType: "image", src: "assets/portfolio/seed-memory-14.jpg", alt: "A Seed's Memory image 14" }
-    ],
-    gallery: [
-      { mediaType: "video", src: "assets/portfolio/a-seeds-memory.mov", poster: "assets/portfolio/seed-memory-01.jpg", controls: true, alt: "Memento – A Seed's Memory animation" }
-    ]
-  },
+
   // {
   //   id: "when-night-comes",
   //   title: "When Night Comes",
@@ -425,31 +437,7 @@ const PROJECTS = [
       { mediaType: "image", src: "assets/portfolio/pinocchio-illustrations.webp", alt: "Pinocchio illustrations" }
     ]
   },
-  {
-    id: "theatre-posters",
-    title: "Theatre Posters",
-    date: "2026 · Unpublished",
-    type: "Illustration",
-    category: "illustration",
-    collaboration: "Not specified",
-    mediaType: "image",
-    thumb: "assets/portfolio/macbeth-thumbnail.webp",
-    src: "assets/portfolio/macbeth-thumbnail.webp",
-    alt: "Macbeth theatre poster illustration",
-    short: "Macbeth · Don Giovanni · Medea",
-    description: "Illustrations and poster proposals for theatre and opera pieces.",
-    // details: [
-    //   { title: "Macbeth", text: "Illustration for Shakespeare's Macbeth, with sketches, colour study, final drawing and suggested graphics. Ink, watercolour, pencils and oil pastels. 2026, unpublished." },
-    //   { title: "Don Giovanni", text: "Illustration for Mozart's opera Don Giovanni, with colour studies and suggested graphics. Ink, watercolour, pencils and oil pastels. 2026, unpublished." },
-    //   { title: "Medea", text: "Illustration for Euripides' Medea, with initial proposals and colour studies. Ink, watercolour, pencils and oil pastels. 2026, unpublished." }
-    // ],
-    gallery: [
-      { mediaType: "image", src: "assets/portfolio/macbeth-illustration.webp", alt: "Macbeth illustration" },
-      { mediaType: "image", src: "assets/portfolio/macbeth-process.webp", alt: "Macbeth sketches, colour study and graphics" },
-      { mediaType: "image", src: "assets/portfolio/don-giovanni.webp", alt: "Don Giovanni illustration and colour studies" },
-      { mediaType: "image", src: "assets/portfolio/medea.webp", alt: "Medea illustration and proposals" }
-    ]
-  },
+
   {
     id: "carniarmonie-music-festival",
     title: "Carniarmonie Music Festival",
@@ -528,6 +516,23 @@ const PROJECTS = [
       { mediaType: "image", src: "assets/portfolio/menu-fritz-page-1.webp", alt: "Menu 1, page one" },
       { mediaType: "image", src: "assets/portfolio/menu-fritz-page-2.webp", alt: "Menu 1, page two" }
     ]
+  },  
+  {
+    id: "global-consumocracy",
+    title: "Global Consumocracy",
+    date: "2024 · Unpublished",
+    type: "Illustration",
+    category: "illustration",
+    collaboration: "Not specified",
+    mediaType: "image",
+    thumb: "assets/img/GlobalCons3.jpg",
+    src: "assets/img/GlobalCons3.jpg",
+    alt: "Global Consumocracy",
+    short: "",
+    description: "Illustration for an article on the power of consumer choice.",
+    gallery: [
+      { mediaType: "image", src: "assets/portfolio/global-consumocracy-article.webp", alt: "Global Consumocracy article illustration and related studies" }
+    ]
   },
   {
     id: "privacy-landscape",
@@ -558,18 +563,8 @@ const PROJECTS = [
     title: "NVM Landscape",
     date: "Not specified",
     type: "Data storytelling",
-    category: "data",
-    collaboration: "Not specified",
-    mediaType: "red-placeholder",
-    short: "Details coming soon",
-    description: "Project information has not been provided yet.",
-    gallery: []
-  },
-  {
-    id: "little-data-story",
-    title: "Little Data Story",
-    date: "Not specified",
-    type: "Data storytelling",
+    thumb: "assets/img/wafer_texture.png",
+    src: "assets/img/wafer_texture.png",
     category: "data",
     collaboration: "Not specified",
     mediaType: "red-placeholder",
@@ -577,5 +572,17 @@ const PROJECTS = [
     description: "Project information has not been provided yet.",
     gallery: []
   }
+  // {
+  //   id: "little-data-story",
+  //   title: "Little Data Story",
+  //   date: "Not specified",
+  //   type: "Data storytelling",
+  //   category: "data",
+  //   collaboration: "Not specified",
+  //   mediaType: "red-placeholder",
+  //   short: "Details coming soon",
+  //   description: "Project information has not been provided yet.",
+  //   gallery: []
+  // }
 
 ];
