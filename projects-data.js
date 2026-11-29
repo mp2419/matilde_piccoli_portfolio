@@ -21,8 +21,8 @@ const PROJECTS = [
     category: ["data", "animation"],
     collaboration: "Elena Gazzarrini",
     mediaType: "image",
-    thumb: "assets/portfolio/lithium-metamorphosis.png",
-    src: "assets/portfolio/lithium-metamorphosis.png",
+    thumb: "assets/portfolio/lithium-metamorphosis.webp",
+    src: "assets/portfolio/lithium-metamorphosis.webp",
     alt: "Illustrated elements on a dark background from Lithium Metamorphosis",
     short: "Ongoing investigation",
     description: "An ongoing investigation tracing lithium's transformations through the journey of a smartphone battery. The proposed interactive documentary uses the material's perspective to connect its changing forms with the people and places it encounters, through animation, testimony and data visualisation. In collaboration with Elena Gazzarrini. The project link is not available yet.",
@@ -49,9 +49,9 @@ const PROJECTS = [
     ],
     projectLink: "https://personaldata.io/economie-de-la-donnee/",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/digital-dream-festival.png", alt: "Digital Dream Festival poster series for Personal Data.io" },
-      { mediaType: "image", src: "assets/portfolio/personal-data-web-illustrations.png", alt: "Illustrations proposed for Personal Data.io web pages" },
-      { mediaType: "image", src: "assets/portfolio/personal-data-web-proposals.png", alt: "Personal Data.io page proposals and mock-ups" }
+      { mediaType: "image", src: "assets/portfolio/digital-dream-festival.webp", alt: "Digital Dream Festival poster series for Personal Data.io" },
+      { mediaType: "image", src: "assets/portfolio/personal-data-web-illustrations.webp", alt: "Illustrations proposed for Personal Data.io web pages" },
+      { mediaType: "image", src: "assets/portfolio/personal-data-web-proposals.webp", alt: "Personal Data.io page proposals and mock-ups" }
     ]
   },
   // {
@@ -98,7 +98,7 @@ const PROJECTS = [
     short: "",
     description: "Illustration for an article on the power of consumer choice.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/global-consumocracy-article.png", alt: "Global Consumocracy article illustration and related studies" }
+      { mediaType: "image", src: "assets/portfolio/global-consumocracy-article.webp", alt: "Global Consumocracy article illustration and related studies" }
     ]
   },
   {
@@ -115,8 +115,8 @@ const PROJECTS = [
     short: "Collab: Musée Dauphinois, UGA",
     description: "Graphics and illustration for a short film event at Musée Dauphinois, Grenoble, France. Materials: pencil, marker and acrylic pens, with digital editing.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/musee-dauphinois-festival.png", alt: "Musée Dauphinois festival work in the posters portfolio" },
-      { mediaType: "image", src: "assets/portfolio/musee-dauphinois-process.png", alt: "Musée Dauphinois poster, display and original drawing" }
+      { mediaType: "image", src: "assets/portfolio/musee-dauphinois-festival.webp", alt: "Musée Dauphinois festival work in the posters portfolio" },
+      { mediaType: "image", src: "assets/portfolio/musee-dauphinois-process.webp", alt: "Musée Dauphinois poster, display and original drawing" }
     ]
   },
   {
@@ -133,8 +133,8 @@ const PROJECTS = [
     short: "Collab: Musée de Grenoble, UGA",
     description: "Illustration and visual communication for a night of performing arts in collaboration between Musée de Grenoble and Université Grenoble Alpes in Grenoble, France.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/musee-grenoble-festival.png", alt: "Musée de Grenoble festival artwork and flyer" },
-      { mediaType: "image", src: "assets/portfolio/musee-grenoble-process.png", alt: "Musée de Grenoble posters, signage and pin formats" }
+      { mediaType: "image", src: "assets/portfolio/musee-grenoble-festival.webp", alt: "Musée de Grenoble festival artwork and flyer" },
+      { mediaType: "image", src: "assets/portfolio/musee-grenoble-process.webp", alt: "Musée de Grenoble posters, signage and pin formats" }
     ]
   },
   {
@@ -153,9 +153,9 @@ const PROJECTS = [
     short: "",
     description: "An illustrated song based on Vinicio Capossela's ‘Marcia al camposanto’, on the theme of a funeral in rural Italy. Made with Indian ink and coloured pencils.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/al-camposanto-illustration.png", alt: "Al camposanto illustrated song" },
-      { mediaType: "image", src: "assets/portfolio/al-camposanto-sketches.png", alt: "Al camposanto character and foreground sketches" },
-      { mediaType: "image", src: "assets/portfolio/al-camposanto-colour-studies.png", alt: "Al camposanto continuous illustration and colour studies" }
+      { mediaType: "image", src: "assets/portfolio/al-camposanto-illustration.webp", alt: "Al camposanto illustrated song" },
+      { mediaType: "image", src: "assets/portfolio/al-camposanto-sketches.webp", alt: "Al camposanto character and foreground sketches" },
+      { mediaType: "image", src: "assets/portfolio/al-camposanto-colour-studies.webp", alt: "Al camposanto continuous illustration and colour studies" }
     ]
   },
   {
@@ -220,7 +220,7 @@ const PROJECTS = [
   //   short: "Collab: Teatro Maurensig",
   //   description: "Illustration and graphical proposal for Utopia, a children's theatrical and music season in Italy.",
   //   gallery: [
-  //     { mediaType: "image", src: "assets/portfolio/utopia-poster.png", alt: "Utopia poster, sketches and variations" }
+  //     { mediaType: "image", src: "assets/portfolio/utopia-poster.webp", alt: "Utopia poster, sketches and variations" }
   //   ]
   // },
   {
@@ -286,17 +286,17 @@ const PROJECTS = [
     short: "",
     description: "These works explore the tension between technological hyper-rationalism, and raw impulses. In developing these studies, I found myself returning to surrealist landscapes without shadows from childhood memories. Much like psichoanalysis, art served as a bridge to our raw self, helping reconnect with forgotten emotions, and dichotomies, and move beyond. Thought artistic practice, revisiting such inner landscapes has often helped me process the tensions. And within this reflection, a visual vocabulary started to form to translate experience into a relationship between hieroglyphs. \n \n First, the hipbone as the visceral core of the human experience, an anchor for instinct and subconscious movement. They represent a space in-between where raw emotions are contained, waiting to be freed. In tension with this, the tool, a digital copper “key” to reproduce the human psyche under a lens of purpose-driven hyper-rationalism. As a third pole, the “cone” (or pyramid), the spirituality and rituals to make sense of the unknown through transcendental meanings and myths, purposeful yet incoherent. \n Medium: Acrylic paint, indian ink, oil pastels, and copper on canvas.    ",
     gallery: [
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey1_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 1" },
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey2_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 2" },
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey3_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 3" },
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey4_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 4" },
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey5_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 5" },
-      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey6_2023_mixed_30x25cm.jpg", alt: "Id: my Hips & the Key work 6" },
-      { mediaType: "image", src: "assets/img/id/symbols_vol1_03.jpg", alt: "Id: my Hips & the Key symbol 3" },
-      { mediaType: "image", src: "assets/img/id/symbols_vol1_08.jpg", alt: "Id: my Hips & the Key symbol 8" },
-      { mediaType: "image", src: "assets/img/id/symbols_vol1_09.jpg", alt: "Id: my Hips & the Key symbol 9" },
-      { mediaType: "image", src: "assets/img/id/symbols_vol1_11.jpg", alt: "Id: my Hips & the Key symbol 11" },
-      { mediaType: "image", src: "assets/img/id/symbols_vol1_12.jpg", alt: "Id: my Hips & the Key symbol 12" }
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey1_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 1" },
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey2_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 2" },
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey3_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 3" },
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey4_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 4" },
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey5_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 5" },
+      { mediaType: "image", src: "assets/img/id/Matilde_Piccoli_IdmyHipsandthekey6_2023_mixed_30x25cm.webp", alt: "Id: my Hips & the Key work 6" },
+      { mediaType: "image", src: "assets/img/id/symbols_vol1_03.webp", alt: "Id: my Hips & the Key symbol 3" },
+      { mediaType: "image", src: "assets/img/id/symbols_vol1_08.webp", alt: "Id: my Hips & the Key symbol 8" },
+      { mediaType: "image", src: "assets/img/id/symbols_vol1_09.webp", alt: "Id: my Hips & the Key symbol 9" },
+      { mediaType: "image", src: "assets/img/id/symbols_vol1_11.webp", alt: "Id: my Hips & the Key symbol 11" },
+      { mediaType: "image", src: "assets/img/id/symbols_vol1_12.webp", alt: "Id: my Hips & the Key symbol 12" }
     ]
   },
   {
@@ -337,8 +337,8 @@ const PROJECTS = [
     category: "performance",
     collaboration: "Alicia Lázaro",
     mediaType: "image",
-    thumb: "assets/portfolio/mujeres-roca-thumbnail.jpg",
-    src: "assets/portfolio/mujeres-roca-thumbnail.jpg",
+    thumb: "assets/portfolio/mujeres-roca-thumbnail.webp",
+    src: "assets/portfolio/mujeres-roca-thumbnail.webp",
     alt: "A hand drawing the Atacama landscape for Mujeres Roca",
     short: "Real-time drawing · La Wayaka Current",
     description: "Live drawing in audiovisual piece in collaboraiton with singer and composer Alicia Lázaro, made during the La Wayaka Current Desert 23º residency in Chile's Atacama Desert. To create this piece, Alicia took the landscape as an instrument, recording different types of rocks, sand and wind, and using them as the main material for the composition. These field recordings, together with the voice, processed and transformed, create a suggestive, magical soundtrack to Matilde’s real-time drawing. \n  \n Mujeres Roca (Women Rock) brings to life the hidden voices and the ancestral memory of the landscape with a troubled history. When we hold a stone in our hands we hold millions of years of this history. The landscape is alive, the desert speaks, and it awakes in the shape of women; the silent witnesses.",
@@ -378,7 +378,7 @@ const PROJECTS = [
     short: "Podcast cover illustrations",
     description: "Cover illustrations for music podcast episodes by Small Details Collective in Bologna, Italy.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/small-details-podcast.png", alt: "Small Details podcast cover illustrations" }
+      { mediaType: "image", src: "assets/portfolio/small-details-podcast.webp", alt: "Small Details podcast cover illustrations" }
     ]
   },
   {
@@ -395,11 +395,11 @@ const PROJECTS = [
     short: "Alice in Wonderland · Jane & Tarzan",
     description: "Children's book illustration projects, 2026. Indian ink, watercolour, coloured pencils and digital editing.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/alice-illustrations.png", alt: "Alice in Wonderland final illustrations" },
-      { mediaType: "image", src: "assets/portfolio/alice-sketches.png", alt: "Alice in Wonderland style proposal and sketches" },
-      { mediaType: "image", src: "assets/portfolio/jane-tarzan-illustration.png", alt: "Jane and Tarzan illustration" },
-      { mediaType: "image", src: "assets/portfolio/jane-tarzan-storyboard.png", alt: "Jane and Tarzan storyboard" },
-      { mediaType: "image", src: "assets/portfolio/jane-tarzan-characters.png", alt: "Jane and Tarzan character designs" }
+      { mediaType: "image", src: "assets/portfolio/alice-illustrations.webp", alt: "Alice in Wonderland final illustrations" },
+      { mediaType: "image", src: "assets/portfolio/alice-sketches.webp", alt: "Alice in Wonderland style proposal and sketches" },
+      { mediaType: "image", src: "assets/portfolio/jane-tarzan-illustration.webp", alt: "Jane and Tarzan illustration" },
+      { mediaType: "image", src: "assets/portfolio/jane-tarzan-storyboard.webp", alt: "Jane and Tarzan storyboard" },
+      { mediaType: "image", src: "assets/portfolio/jane-tarzan-characters.webp", alt: "Jane and Tarzan character designs" }
     ]
   },
   {
@@ -410,8 +410,8 @@ const PROJECTS = [
     category: "illustration",
     collaboration: "Not specified",
     mediaType: "image",
-    thumb: "assets/portfolio/childrens-digital-thumbnail.png",
-    src: "assets/portfolio/childrens-digital-thumbnail.png",
+    thumb: "assets/portfolio/childrens-digital-thumbnail.webp",
+    src: "assets/portfolio/childrens-digital-thumbnail.webp",
     alt: "Mary Poppins illustration",
     short: "Mary Poppins · Pinocchio",
     description: "Digital illustration studies for children's book projects.",
@@ -420,9 +420,9 @@ const PROJECTS = [
       { title: "Pinocchio", text: "Illustrations for a children's book based on Pinocchio by Carlo Collodi. 2026, unpublished." }
     ],
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/mary-poppins-illustrations.png", alt: "Mary Poppins illustrations" },
-      { mediaType: "image", src: "assets/portfolio/mary-poppins-more.png", alt: "More Mary Poppins illustrations" },
-      { mediaType: "image", src: "assets/portfolio/pinocchio-illustrations.png", alt: "Pinocchio illustrations" }
+      { mediaType: "image", src: "assets/portfolio/mary-poppins-illustrations.webp", alt: "Mary Poppins illustrations" },
+      { mediaType: "image", src: "assets/portfolio/mary-poppins-more.webp", alt: "More Mary Poppins illustrations" },
+      { mediaType: "image", src: "assets/portfolio/pinocchio-illustrations.webp", alt: "Pinocchio illustrations" }
     ]
   },
   {
@@ -433,8 +433,8 @@ const PROJECTS = [
     category: "illustration",
     collaboration: "Not specified",
     mediaType: "image",
-    thumb: "assets/portfolio/macbeth-thumbnail.png",
-    src: "assets/portfolio/macbeth-thumbnail.png",
+    thumb: "assets/portfolio/macbeth-thumbnail.webp",
+    src: "assets/portfolio/macbeth-thumbnail.webp",
     alt: "Macbeth theatre poster illustration",
     short: "Macbeth · Don Giovanni · Medea",
     description: "Illustrations and poster proposals for theatre and opera pieces.",
@@ -444,10 +444,10 @@ const PROJECTS = [
     //   { title: "Medea", text: "Illustration for Euripides' Medea, with initial proposals and colour studies. Ink, watercolour, pencils and oil pastels. 2026, unpublished." }
     // ],
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/macbeth-illustration.png", alt: "Macbeth illustration" },
-      { mediaType: "image", src: "assets/portfolio/macbeth-process.png", alt: "Macbeth sketches, colour study and graphics" },
-      { mediaType: "image", src: "assets/portfolio/don-giovanni.png", alt: "Don Giovanni illustration and colour studies" },
-      { mediaType: "image", src: "assets/portfolio/medea.png", alt: "Medea illustration and proposals" }
+      { mediaType: "image", src: "assets/portfolio/macbeth-illustration.webp", alt: "Macbeth illustration" },
+      { mediaType: "image", src: "assets/portfolio/macbeth-process.webp", alt: "Macbeth sketches, colour study and graphics" },
+      { mediaType: "image", src: "assets/portfolio/don-giovanni.webp", alt: "Don Giovanni illustration and colour studies" },
+      { mediaType: "image", src: "assets/portfolio/medea.webp", alt: "Medea illustration and proposals" }
     ]
   },
   {
@@ -459,15 +459,15 @@ const PROJECTS = [
     collaboration: "Carniarmonie Music Festival",
     mediaType: "image",
     thumb: "assets/portfolio/carniarmonie-psd-thumbnail.webp",
-    src: "assets/portfolio/carniarmonie-thumbnail.png",
+    src: "assets/portfolio/carniarmonie-thumbnail.webp",
     includeThumbnailInHero: false,
     includeThumbnailInGallery: false,
     alt: "Lower half of the selected Carniarmonie poster proposal",
     short: "Concert season · Udine, Italy",
     description: "Illustration for a classical music concert season in rural churches in the mountains of north-eastern Italy. Udine, Italy, 2024.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/carniarmonie-final.png", alt: "Carniarmonie final illustration and printed format" },
-      { mediaType: "image", src: "assets/portfolio/carniarmonie-proposals.png", alt: "Three initial Carniarmonie poster proposals" },
+      { mediaType: "image", src: "assets/portfolio/carniarmonie-final.webp", alt: "Carniarmonie final illustration and printed format" },
+      { mediaType: "image", src: "assets/portfolio/carniarmonie-proposals.webp", alt: "Three initial Carniarmonie poster proposals" },
     ]
   },
   {
@@ -484,8 +484,8 @@ const PROJECTS = [
     short: "Other Digital Illustrations",
     description: "Selection of digital illustrations for various articles and posters.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/digital-nomad-article.png", alt: "Digital nomad life illustration, proposals and editorial mock-up" },
-      { mediaType: "image", src: "assets/portfolio/utopia-poster.png", alt: "Utopia poster, sketches and variations" }
+      { mediaType: "image", src: "assets/portfolio/digital-nomad-article.webp", alt: "Digital nomad life illustration, proposals and editorial mock-up" },
+      { mediaType: "image", src: "assets/portfolio/utopia-poster.webp", alt: "Utopia poster, sketches and variations" }
     ]
   },
   {
@@ -502,10 +502,10 @@ const PROJECTS = [
     short: "Postcards and winter wishes",
     description: "Christmas and winter postcards for Christmas markets. Grenoble, France.",
     gallery: [
-      { mediaType: "image", src: "assets/portfolio/christmas-card-2025.png", alt: "2025 Christmas postcard and original drawing" },
-      { mediaType: "image", src: "assets/portfolio/christmas-cards-2024.png", alt: "2024 Christmas market postcards" },
-      { mediaType: "image", src: "assets/portfolio/christmas-cards-2024-more.png", alt: "More 2024 Christmas cards" },
-      { mediaType: "image", src: "assets/portfolio/winter-card-2024.png", alt: "2024 winter card and stickers" }
+      { mediaType: "image", src: "assets/portfolio/christmas-card-2025.webp", alt: "2025 Christmas postcard and original drawing" },
+      { mediaType: "image", src: "assets/portfolio/christmas-cards-2024.webp", alt: "2024 Christmas market postcards" },
+      { mediaType: "image", src: "assets/portfolio/christmas-cards-2024-more.webp", alt: "More 2024 Christmas cards" },
+      { mediaType: "image", src: "assets/portfolio/winter-card-2024.webp", alt: "2024 winter card and stickers" }
     ]
   },
   {
@@ -525,8 +525,8 @@ const PROJECTS = [
       { mediaType: "image", src: "assets/portfolio/menu-illustration-01.webp", alt: "Illustrated menu with colourful lettering" },
       { mediaType: "image", src: "assets/portfolio/menu-illustration-03.webp", alt: "Thanksgiving dinner menu illustration" },
       { mediaType: "image", src: "assets/portfolio/menu-illustration-04.webp", alt: "Illustrated Thanksgiving dinner spread" },
-      { mediaType: "image", src: "assets/portfolio/menu-fritz-page-1.webp", alt: "Menu Fritz, page one" },
-      { mediaType: "image", src: "assets/portfolio/menu-fritz-page-2.webp", alt: "Menu Fritz, page two" }
+      { mediaType: "image", src: "assets/portfolio/menu-fritz-page-1.webp", alt: "Menu 1, page one" },
+      { mediaType: "image", src: "assets/portfolio/menu-fritz-page-2.webp", alt: "Menu 1, page two" }
     ]
   },
   {
